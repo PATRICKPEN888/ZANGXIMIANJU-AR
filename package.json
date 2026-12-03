@@ -1,0 +1,10 @@
+{
+  "name": "mask-ar-wenba",
+  "version": "7.0.0",
+  "private": true,
+  "description": "藏戏温巴面具 Web AR —— MindAR + A-Frame 三层沉浸式体验",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

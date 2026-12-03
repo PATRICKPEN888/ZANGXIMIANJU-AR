@@ -1,0 +1,12 @@
+{
+  "name": "藏戏面具 · 温巴 AR 体验",
+  "short_name": "藏戏面具AR",
+  "description": "藏戏温巴面具 WebAR 三层沉浸式体验",
+  "display": "standalone",
+  "display_override": ["standalone", "fullscreen"],
+  "orientation": "portrait",
+  "background_color": "#0a0806",
+  "theme_color": "#0a0806",
+  "start_url": ".",
+  "icons": [{ "src": "./icon-mask.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }]
+}
